@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Desktop\\Criptografie\\substPolialfabetica\u002Bcifrul vigenere\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BEF14286-91DF-4B0D-9895-D5028098000C}|substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere.csproj|c:\\users\\admin\\desktop\\criptografie\\substpolialfabetica\u002Bcifrul vigenere\\substpolialfabetica\u002Bcifrul vigenere\\cilindruljefferson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEF14286-91DF-4B0D-9895-D5028098000C}|substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere.csproj|solutionrelative:substpolialfabetica\u002Bcifrul vigenere\\cilindruljefferson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEF14286-91DF-4B0D-9895-D5028098000C}|substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere.csproj|c:\\users\\admin\\desktop\\criptografie\\substpolialfabetica\u002Bcifrul vigenere\\substpolialfabetica\u002Bcifrul vigenere\\cuvinte.in||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BEF14286-91DF-4B0D-9895-D5028098000C}|substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere.csproj|solutionrelative:substpolialfabetica\u002Bcifrul vigenere\\cuvinte.in||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEF14286-91DF-4B0D-9895-D5028098000C}|substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere.csproj|c:\\users\\admin\\desktop\\criptografie\\substpolialfabetica\u002Bcifrul vigenere\\substpolialfabetica\u002Bcifrul vigenere\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEF14286-91DF-4B0D-9895-D5028098000C}|substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere.csproj|solutionrelative:substpolialfabetica\u002Bcifrul vigenere\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEF14286-91DF-4B0D-9895-D5028098000C}|substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere.csproj|c:\\users\\admin\\desktop\\criptografie\\substpolialfabetica\u002Bcifrul vigenere\\substpolialfabetica\u002Bcifrul vigenere\\vigenere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEF14286-91DF-4B0D-9895-D5028098000C}|substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere.csproj|solutionrelative:substpolialfabetica\u002Bcifrul vigenere\\vigenere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BEF14286-91DF-4B0D-9895-D5028098000C}|substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere.csproj|c:\\users\\admin\\desktop\\criptografie\\substpolialfabetica\u002Bcifrul vigenere\\substpolialfabetica\u002Bcifrul vigenere\\substitutiepolialfabetica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BEF14286-91DF-4B0D-9895-D5028098000C}|substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere.csproj|solutionrelative:substpolialfabetica\u002Bcifrul vigenere\\substitutiepolialfabetica.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "cuvinte.in",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Criptografie\\substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere\\cuvinte.in",
+              "RelativeDocumentMoniker": "substPolialfabetica\u002Bcifrul vigenere\\cuvinte.in",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Criptografie\\substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere\\cuvinte.in",
+              "RelativeToolTip": "substPolialfabetica\u002Bcifrul vigenere\\cuvinte.in",
+              "ViewState": "AgIAAIYEAAAAAAAAAAAgwJgEAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-10-25T14:05:52.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "cilindrulJefferson.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Criptografie\\substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere\\cilindrulJefferson.cs",
+              "RelativeDocumentMoniker": "substPolialfabetica\u002Bcifrul vigenere\\cilindrulJefferson.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Criptografie\\substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere\\cilindrulJefferson.cs*",
+              "RelativeToolTip": "substPolialfabetica\u002Bcifrul vigenere\\cilindrulJefferson.cs*",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwA4AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-25T14:19:04.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Criptografie\\substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere\\Program.cs",
+              "RelativeDocumentMoniker": "substPolialfabetica\u002Bcifrul vigenere\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Criptografie\\substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere\\Program.cs",
+              "RelativeToolTip": "substPolialfabetica\u002Bcifrul vigenere\\Program.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAUwHoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-25T11:40:54.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Vigenere.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Criptografie\\substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere\\Vigenere.cs",
+              "RelativeDocumentMoniker": "substPolialfabetica\u002Bcifrul vigenere\\Vigenere.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Criptografie\\substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere\\Vigenere.cs",
+              "RelativeToolTip": "substPolialfabetica\u002Bcifrul vigenere\\Vigenere.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAA3wEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-25T12:11:28.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SubstitutiePolialfabetica.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Criptografie\\substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere\\SubstitutiePolialfabetica.cs",
+              "RelativeDocumentMoniker": "substPolialfabetica\u002Bcifrul vigenere\\SubstitutiePolialfabetica.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Criptografie\\substPolialfabetica\u002Bcifrul vigenere\\substPolialfabetica\u002Bcifrul vigenere\\SubstitutiePolialfabetica.cs",
+              "RelativeToolTip": "substPolialfabetica\u002Bcifrul vigenere\\SubstitutiePolialfabetica.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwFwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-25T11:41:41.42Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

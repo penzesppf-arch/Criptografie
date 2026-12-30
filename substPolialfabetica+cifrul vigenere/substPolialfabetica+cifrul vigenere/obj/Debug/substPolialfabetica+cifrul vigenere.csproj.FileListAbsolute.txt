@@ -1,0 +1,8 @@
+C:\Users\admin\Desktop\Criptografie\substPolialfabetica+cifrul vigenere\substPolialfabetica+cifrul vigenere\bin\Debug\substPolialfabetica+cifrul vigenere.exe.config
+C:\Users\admin\Desktop\Criptografie\substPolialfabetica+cifrul vigenere\substPolialfabetica+cifrul vigenere\bin\Debug\substPolialfabetica+cifrul vigenere.exe
+C:\Users\admin\Desktop\Criptografie\substPolialfabetica+cifrul vigenere\substPolialfabetica+cifrul vigenere\bin\Debug\substPolialfabetica+cifrul vigenere.pdb
+C:\Users\admin\Desktop\Criptografie\substPolialfabetica+cifrul vigenere\substPolialfabetica+cifrul vigenere\obj\Debug\substPolialfabetica+cifrul vigenere.csproj.AssemblyReference.cache
+C:\Users\admin\Desktop\Criptografie\substPolialfabetica+cifrul vigenere\substPolialfabetica+cifrul vigenere\obj\Debug\substPolialfabetica+cifrul vigenere.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\Criptografie\substPolialfabetica+cifrul vigenere\substPolialfabetica+cifrul vigenere\obj\Debug\substPolialfabetica+cifrul vigenere.exe
+C:\Users\admin\Desktop\Criptografie\substPolialfabetica+cifrul vigenere\substPolialfabetica+cifrul vigenere\obj\Debug\substPolialfabetica+cifrul vigenere.pdb
+C:\Users\admin\Desktop\Criptografie\substPolialfabetica+cifrul vigenere\substPolialfabetica+cifrul vigenere\bin\Debug\cuvinte.in
