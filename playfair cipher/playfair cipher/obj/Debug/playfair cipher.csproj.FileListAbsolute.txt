@@ -1,0 +1,7 @@
+C:\Users\admin\Desktop\Criptografie\playfair cipher\playfair cipher\bin\Debug\playfair cipher.exe.config
+C:\Users\admin\Desktop\Criptografie\playfair cipher\playfair cipher\bin\Debug\playfair cipher.exe
+C:\Users\admin\Desktop\Criptografie\playfair cipher\playfair cipher\bin\Debug\playfair cipher.pdb
+C:\Users\admin\Desktop\Criptografie\playfair cipher\playfair cipher\obj\Debug\playfair cipher.csproj.AssemblyReference.cache
+C:\Users\admin\Desktop\Criptografie\playfair cipher\playfair cipher\obj\Debug\playfair cipher.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\Criptografie\playfair cipher\playfair cipher\obj\Debug\playfair cipher.exe
+C:\Users\admin\Desktop\Criptografie\playfair cipher\playfair cipher\obj\Debug\playfair cipher.pdb
