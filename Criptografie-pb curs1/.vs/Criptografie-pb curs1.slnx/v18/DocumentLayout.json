@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Desktop\\Criptografie\\Criptografie-pb curs1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0BC77F9-2923-4CBB-9B93-3EB79CC89D27}|Criptografie-pb curs1\\Criptografie-pb curs1.csproj|c:\\users\\admin\\desktop\\criptografie\\criptografie-pb curs1\\criptografie-pb curs1\\rot13.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0BC77F9-2923-4CBB-9B93-3EB79CC89D27}|Criptografie-pb curs1\\Criptografie-pb curs1.csproj|solutionrelative:criptografie-pb curs1\\rot13.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0BC77F9-2923-4CBB-9B93-3EB79CC89D27}|Criptografie-pb curs1\\Criptografie-pb curs1.csproj|c:\\users\\admin\\desktop\\criptografie\\criptografie-pb curs1\\criptografie-pb curs1\\caesarcipher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0BC77F9-2923-4CBB-9B93-3EB79CC89D27}|Criptografie-pb curs1\\Criptografie-pb curs1.csproj|solutionrelative:criptografie-pb curs1\\caesarcipher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0BC77F9-2923-4CBB-9B93-3EB79CC89D27}|Criptografie-pb curs1\\Criptografie-pb curs1.csproj|c:\\users\\admin\\desktop\\criptografie\\criptografie-pb curs1\\criptografie-pb curs1\\encyptionalgorithm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0BC77F9-2923-4CBB-9B93-3EB79CC89D27}|Criptografie-pb curs1\\Criptografie-pb curs1.csproj|solutionrelative:criptografie-pb curs1\\encyptionalgorithm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0BC77F9-2923-4CBB-9B93-3EB79CC89D27}|Criptografie-pb curs1\\Criptografie-pb curs1.csproj|c:\\users\\admin\\desktop\\criptografie\\criptografie-pb curs1\\criptografie-pb curs1\\monoalphabeticsubstitution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0BC77F9-2923-4CBB-9B93-3EB79CC89D27}|Criptografie-pb curs1\\Criptografie-pb curs1.csproj|solutionrelative:criptografie-pb curs1\\monoalphabeticsubstitution.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0BC77F9-2923-4CBB-9B93-3EB79CC89D27}|Criptografie-pb curs1\\Criptografie-pb curs1.csproj|c:\\users\\admin\\desktop\\criptografie\\criptografie-pb curs1\\criptografie-pb curs1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0BC77F9-2923-4CBB-9B93-3EB79CC89D27}|Criptografie-pb curs1\\Criptografie-pb curs1.csproj|solutionrelative:criptografie-pb curs1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0BC77F9-2923-4CBB-9B93-3EB79CC89D27}|Criptografie-pb curs1\\Criptografie-pb curs1.csproj|c:\\users\\admin\\desktop\\criptografie\\criptografie-pb curs1\\criptografie-pb curs1\\substitutioncipher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0BC77F9-2923-4CBB-9B93-3EB79CC89D27}|Criptografie-pb curs1\\Criptografie-pb curs1.csproj|solutionrelative:criptografie-pb curs1\\substitutioncipher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0BC77F9-2923-4CBB-9B93-3EB79CC89D27}|Criptografie-pb curs1\\Criptografie-pb curs1.csproj|c:\\users\\admin\\desktop\\criptografie\\criptografie-pb curs1\\criptografie-pb curs1\\rotationcipher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0BC77F9-2923-4CBB-9B93-3EB79CC89D27}|Criptografie-pb curs1\\Criptografie-pb curs1.csproj|solutionrelative:criptografie-pb curs1\\rotationcipher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ROT13.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Criptografie\\Criptografie-pb curs1\\Criptografie-pb curs1\\ROT13.cs",
+              "RelativeDocumentMoniker": "Criptografie-pb curs1\\ROT13.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Criptografie\\Criptografie-pb curs1\\Criptografie-pb curs1\\ROT13.cs",
+              "RelativeToolTip": "Criptografie-pb curs1\\ROT13.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-17T17:18:47.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Criptografie\\Criptografie-pb curs1\\Criptografie-pb curs1\\Program.cs",
+              "RelativeDocumentMoniker": "Criptografie-pb curs1\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Criptografie\\Criptografie-pb curs1\\Criptografie-pb curs1\\Program.cs",
+              "RelativeToolTip": "Criptografie-pb curs1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-12T08:16:00.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MonoalphabeticSubstitution.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Criptografie\\Criptografie-pb curs1\\Criptografie-pb curs1\\MonoalphabeticSubstitution.cs",
+              "RelativeDocumentMoniker": "Criptografie-pb curs1\\MonoalphabeticSubstitution.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Criptografie\\Criptografie-pb curs1\\Criptografie-pb curs1\\MonoalphabeticSubstitution.cs",
+              "RelativeToolTip": "Criptografie-pb curs1\\MonoalphabeticSubstitution.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAUwCEAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-17T17:05:05.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SubstitutionCipher.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Criptografie\\Criptografie-pb curs1\\Criptografie-pb curs1\\SubstitutionCipher.cs",
+              "RelativeDocumentMoniker": "Criptografie-pb curs1\\SubstitutionCipher.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Criptografie\\Criptografie-pb curs1\\Criptografie-pb curs1\\SubstitutionCipher.cs",
+              "RelativeToolTip": "Criptografie-pb curs1\\SubstitutionCipher.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-17T16:52:48.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EncyptionAlgorithm.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Criptografie\\Criptografie-pb curs1\\Criptografie-pb curs1\\EncyptionAlgorithm.cs",
+              "RelativeDocumentMoniker": "Criptografie-pb curs1\\EncyptionAlgorithm.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Criptografie\\Criptografie-pb curs1\\Criptografie-pb curs1\\EncyptionAlgorithm.cs",
+              "RelativeToolTip": "Criptografie-pb curs1\\EncyptionAlgorithm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-17T16:42:45.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CaesarCipher.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Criptografie\\Criptografie-pb curs1\\Criptografie-pb curs1\\CaesarCipher.cs",
+              "RelativeDocumentMoniker": "Criptografie-pb curs1\\CaesarCipher.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Criptografie\\Criptografie-pb curs1\\Criptografie-pb curs1\\CaesarCipher.cs",
+              "RelativeToolTip": "Criptografie-pb curs1\\CaesarCipher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-17T17:03:51.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RotationCipher.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Criptografie\\Criptografie-pb curs1\\Criptografie-pb curs1\\RotationCipher.cs",
+              "RelativeDocumentMoniker": "Criptografie-pb curs1\\RotationCipher.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Criptografie\\Criptografie-pb curs1\\Criptografie-pb curs1\\RotationCipher.cs",
+              "RelativeToolTip": "Criptografie-pb curs1\\RotationCipher.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAywBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-17T16:58:03.565Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
