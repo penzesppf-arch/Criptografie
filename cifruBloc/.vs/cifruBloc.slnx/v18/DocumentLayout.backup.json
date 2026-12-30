@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\Desktop\\Criptografie\\cifruBloc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23E176AC-5695-4A3D-AD1B-513BB25D4FB1}|cifruBloc\\cifruBloc.csproj|c:\\users\\admin\\desktop\\criptografie\\cifrubloc\\cifrubloc\\filecipher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23E176AC-5695-4A3D-AD1B-513BB25D4FB1}|cifruBloc\\cifruBloc.csproj|solutionrelative:cifrubloc\\filecipher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23E176AC-5695-4A3D-AD1B-513BB25D4FB1}|cifruBloc\\cifruBloc.csproj|c:\\users\\admin\\desktop\\criptografie\\cifrubloc\\cifrubloc\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{23E176AC-5695-4A3D-AD1B-513BB25D4FB1}|cifruBloc\\cifruBloc.csproj|solutionrelative:cifrubloc\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23E176AC-5695-4A3D-AD1B-513BB25D4FB1}|cifruBloc\\cifruBloc.csproj|c:\\users\\admin\\desktop\\criptografie\\cifrubloc\\cifrubloc\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23E176AC-5695-4A3D-AD1B-513BB25D4FB1}|cifruBloc\\cifruBloc.csproj|solutionrelative:cifrubloc\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileCipher.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Criptografie\\cifruBloc\\cifruBloc\\FileCipher.cs",
+              "RelativeDocumentMoniker": "cifruBloc\\FileCipher.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Criptografie\\cifruBloc\\cifruBloc\\FileCipher.cs",
+              "RelativeToolTip": "cifruBloc\\FileCipher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T19:25:21.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Criptografie\\cifruBloc\\cifruBloc\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "cifruBloc\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Criptografie\\cifruBloc\\cifruBloc\\MainWindow.xaml.cs",
+              "RelativeToolTip": "cifruBloc\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAlwH8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T18:34:05.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\admin\\Desktop\\Criptografie\\cifruBloc\\cifruBloc\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "cifruBloc\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\admin\\Desktop\\Criptografie\\cifruBloc\\cifruBloc\\MainWindow.xaml",
+              "RelativeToolTip": "cifruBloc\\MainWindow.xaml",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAAAIYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-30T17:43:23.666Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

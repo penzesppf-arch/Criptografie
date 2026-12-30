@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "cifruBloc (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "cifruBloc (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

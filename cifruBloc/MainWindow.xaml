@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="cifruBloc.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto"
+                  HorizontalScrollBarVisibility="Auto">
+
+        <StackPanel Spacing="17"
+                    Padding="25"
+                    MinWidth="800">
+
+            <TextBlock Text="Criptarea fisierelor"
+                       FontSize="25"
+                       FontWeight="SemiBold"/>
+
+            <!-- Fisier intrare -->
+            <Grid ColumnSpacing="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="125"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Text="Input File:"
+                           VerticalAlignment="Center"/>
+
+                <TextBox x:Name="txtInput"
+                         Grid.Column="1"
+                         PlaceholderText="Alege fisierul de intrare"/>
+
+                <Button x:Name="btnBrowseInput"
+                        Grid.Column="2"
+                        Content="Browse..."
+                        Click="btnBrowseInput_Click"/>
+            </Grid>
+
+            <!-- Fisier iesire -->
+            <Grid ColumnSpacing="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="125"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Text="Output File:"
+                           VerticalAlignment="Center"/>
+
+                <TextBox x:Name="txtOutput"
+                         Grid.Column="1"
+                         PlaceholderText="Alege destinatia"/>
+
+                <Button x:Name="btnBrowseOutput"
+                        Grid.Column="2"
+                        Content="Browse..."
+                        Click="btnBrowseOutput_Click"/>
+            </Grid>
+
+            <!-- Algoritm, Key, IV -->
+            <Grid ColumnSpacing="12" RowSpacing="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="125"/>
+                    <ColumnDefinition Width="190"/>
+                    <ColumnDefinition Width="42"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <TextBlock Text="Algoritm:"
+                           Grid.Row="0"
+                           Grid.Column="0"
+                           VerticalAlignment="Center"/>
+
+                <ComboBox x:Name="cmbAlgoritm"
+                          Grid.Row="0"
+                          Grid.Column="1"
+                          SelectedIndex="2"
+                          HorizontalAlignment="Stretch">
+                    <ComboBoxItem Content="DES"/>
+                    <ComboBoxItem Content="TripleDES"/>
+                    <ComboBoxItem Content="AES"/>
+                    <ComboBoxItem Content="Rijndael"/>
+                    <ComboBoxItem Content="RC2"/>
+                </ComboBox>
+
+                <TextBlock Text="Key:"
+                           Grid.Row="0"
+                           Grid.Column="2"
+                           VerticalAlignment="Center"/>
+
+                <TextBox x:Name="txtKey"
+                         Grid.Row="0"
+                         Grid.Column="3"
+                         PlaceholderText="Cheie hex; gol = genereaza automat"/>
+
+                <TextBlock Text="IV:"
+                           Grid.Row="1"
+                           Grid.Column="2"
+                           VerticalAlignment="Center"/>
+
+                <TextBox x:Name="txtIV"
+                         Grid.Row="1"
+                         Grid.Column="3"
+                         IsReadOnly="True"
+                         PlaceholderText="Generat automat; se salveaza in fisier"/>
+            </Grid>
+
+            <!-- Mod operare -->
+            <Grid ColumnSpacing="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="125"/>
+                    <ColumnDefinition Width="235"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Text="Mod de operare:"
+                           VerticalAlignment="Center"/>
+
+                <ComboBox x:Name="cmbMode"
+                          Grid.Column="1"
+                          SelectedIndex="1"
+                          HorizontalAlignment="Stretch">
+                    <ComboBoxItem Content="ECB"/>
+                    <ComboBoxItem Content="CBC"/>
+                    <ComboBoxItem Content="OFB"/>
+                    <ComboBoxItem Content="CFB"/>
+                    <ComboBoxItem Content="CTS"/>
+                </ComboBox>
+            </Grid>
+
+            <!-- Padding -->
+            <Grid ColumnSpacing="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="125"/>
+                    <ColumnDefinition Width="235"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Text="Mod de padding:"
+                           VerticalAlignment="Center"/>
+
+                <ComboBox x:Name="cmbPadding"
+                          Grid.Column="1"
+                          SelectedIndex="1"
+                          HorizontalAlignment="Stretch">
+                    <ComboBoxItem Content="None"/>
+                    <ComboBoxItem Content="PKCS7"/>
+                    <ComboBoxItem Content="Zeros"/>
+                    <ComboBoxItem Content="ANSIX923"/>
+                    <ComboBoxItem Content="ISO10126"/>
+                </ComboBox>
+            </Grid>
+
+            <!-- Butoane -->
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Right"
+                        Spacing="15"
+                        Margin="0,18,0,0">
+
+                <Button x:Name="btnEncrypt"
+                        Content="Encrypt"
+                        Width="120"
+                        HorizontalContentAlignment="Center"
+                        Click="btnEncrypt_Click"/>
+
+                <Button x:Name="btnDecrypt"
+                        Content="Decrypt"
+                        Width="120"
+                        HorizontalContentAlignment="Center"
+                        Click="btnDecrypt_Click"/>
+            </StackPanel>
+
+            <TextBlock x:Name="txtStatus"
+                       TextWrapping="Wrap"
+                       FontSize="14"/>
+
+            <TextBlock
+                Text="Pentru fisiere personale, alege AES + CBC + PKCS7. Pastreaza cheia (Key)."
+                FontSize="12"
+                Opacity="0.7"
+                TextWrapping="Wrap"/>
+
+        </StackPanel>
+    </ScrollViewer>
+</Window>
